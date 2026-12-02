@@ -2,17 +2,19 @@
 
 Головоломка с лягушками на WinForms: развести лягушек, смотрящих в разные стороны, за минимум прыжков.
 
+## Демо
+
 <p align="center">
-  <img src="FrogsWinFormsApp/Resources/LeftFrog.png" alt="Лягушка влево" height="96" />
-  <img src="FrogsWinFormsApp/Resources/Empty.png" alt="Пустой листок" height="96" />
-  <img src="FrogsWinFormsApp/Resources/RightFrog.png" alt="Лягушка вправо" height="96" />
+  <img src="docs/demo.gif" alt="Геймплей Frogs" width="480" />
 </p>
 
 <p align="center">
-  <img src="FrogsWinFormsApp/Resources/Win.png" alt="Экран победы" height="140" />
+  <img src="FrogsWinFormsApp/Resources/LeftFrog.png" alt="Лягушка влево" height="72" />
+  <img src="FrogsWinFormsApp/Resources/Empty.png" alt="Пустой листок" height="72" />
+  <img src="FrogsWinFormsApp/Resources/RightFrog.png" alt="Лягушка вправо" height="72" />
+  &nbsp;
+  <img src="FrogsWinFormsApp/Resources/Win.png" alt="Экран победы" height="72" />
 </p>
-
-> Это спрайты из игры, не полный скриншот окна. Полный кадр UI можно добавить как `docs/screenshot.png`.
 
 ## Правила
 
